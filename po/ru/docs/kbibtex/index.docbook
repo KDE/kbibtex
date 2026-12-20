@@ -485,7 +485,7 @@
 >foo</replaceable
 > — это имя файла <filename role="extension"
 >bib</filename
->, соданного с помощью &kbibtex;, а <quote
+>, созданного с помощью &kbibtex;, а <quote
 >plain</quote
 > — это название библиографического стиля. </para>
     <para
